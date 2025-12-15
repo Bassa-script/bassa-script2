@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bassa Script — Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="logo">
+
+        <button id="theme-toggle" class="theme-toggle">🌙</button>
+        <div class="logo-mark">𖫘</div>
+        <div class="logo-text">
+            <span class="logo-title">Bassa Script</span>
+            <span class="logo-subtitle">Learn • Preserve • Connect</span>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="alphabet.html">Alphabet</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="quiz.html" class="active">Quiz</a>
+    </nav>
+</header>
+
+<!-- INTRO -->
+<section class="section intro">
+    <h1>Quiz</h1>
+    <p>
+        Test your knowledge of the Bassa Vah script.  
+        If you started from a lesson, this quiz will focus on the characters from that lesson.
+    </p>
+</section>
+
+<!-- QUIZ BOX -->
+<section class="quiz-box">
+    <h2 id="question">Loading question...</h2>
+    <div id="options"></div>
+
+    <div id="quiz-score" class="quiz-score">
+        Score: 0 / 0
+    </div>
+
+    <button class="btn secondary" id="review-btn" style="display:none;" onclick="startReviewMode()">
+    Review Mistakes
+    </button>
+
+    <button class="btn primary" onclick="nextQuestion()">Next</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <p>© 2025 Bassa Script — Honoring Liberian heritage.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
